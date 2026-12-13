@@ -296,3 +296,6 @@ Dorado: #C9B27C
     height: auto;
     margin: 0 auto;
 }
+.no-wrap {
+    white-space: nowrap;
+}
