@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Administración | Custom Storee</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background: #F7F4EF;
+        }
+
+        .admin-container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 25px;
+        }
+
+        .admin-box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #00000010;
+        }
+
+        .admin-box h2 {
+            color: #D8A7B1;
+            margin-bottom: 25px;
+        }
+
+        .admin-box input,
+        .admin-box textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #E5C5CC;
+            border-radius: 8px;
+        }
+
+        .admin-box button {
+            background: #D8A7B1;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        .admin-box button:hover {
+            opacity: 0.8;
+        }
+
+        #panel {
+            display: none;
+        }
+
+        .producto-admin {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .producto-admin img {
+            width: 65px;
+            height: 65px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="encabezado">
+      <img src="imagenes/logo.png" alt="Custom Storee" class="logo-imagen">
+
+        <p class="eslogan">Panel de administración</p>
+    </header>
+
+    <main class="admin-container">
+
+        <!-- INICIO DE SESIÓN -->
+
+        <section class="admin-box" id="login">
+
+            <h2>Acceso privado</h2>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Correo electrónico"
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Contraseña"
+            >
+
+            <button id="btnLogin">Iniciar sesión</button>
+
+            <p id="mensajeLogin"></p>
+
+        </section>
+
+
+        <!-- PANEL ADMINISTRATIVO -->
+
+        <section class="admin-box" id="panel">
+
+            <h2>Administrar productos</h2>
+
+            <button id="btnCerrarSesion">Cerrar sesión</button>
+
+            <hr>
+
+            <h3>Agregar producto</h3>
+
+            <input
+                type="text"
+                id="nombre"
+                placeholder="Nombre del producto"
+            >
+
+            <textarea
+                id="descripcion"
+                placeholder="Descripción"
+            ></textarea>
+
+            <input
+                type="number"
+                id="precio"
+                placeholder="Precio en guaraníes"
+            >
+
+            <input
+                type="file"
+                id="imagen"
+                accept="image/*"
+            >
+
+            <button id="btnGuardar">Guardar producto</button>
+
+            <p id="mensajeAdmin"></p>
+
+            <hr>
+
+            <h3>Productos registrados</h3>
+
+            <div id="listaProductos"></div>
+
+        </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="admin.js"></script>
+
+</body>
+</html>

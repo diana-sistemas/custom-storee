@@ -1,0 +1,298 @@
+/* =====================================
+   1. TIPOGRAFÍA
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* =====================================
+   2. CONFIGURACIÓN GENERAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F7F4EF;
+    font-family: Arial, sans-serif;
+    color: #5C4B4B;
+    text-align: center;
+}
+
+
+/* =====================================
+   3. ENCABEZADO Y LOGOTIPO
+===================================== */
+
+.encabezado {
+    background-color: #FAFAFA;
+    padding: 45px 15px;
+    text-align: center;
+}
+
+.logo-texto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.logo-texto h1 {
+    font-family: 'Berkshire Swash', cursive;
+    font-size: clamp(35px, 6vw, 75px);
+    color: #F1C1CC;
+    letter-spacing: -2px;
+}
+
+.corazon {
+    font-size: 85px;
+    color: #F1C1CC;
+    font-family: cursive;
+    transform: rotate(-15deg);
+}
+
+.eslogan {
+    color: #D8A7B1;
+    font-size: 18px;
+    margin: 25px;
+}
+
+
+/* =====================================
+   4. SECCIÓN DE PRODUCTOS
+===================================== */
+
+#productos {
+    padding: 55px 20px;
+}
+
+/* TÍTULO DE LA COLECCIÓN */
+
+#productos h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #D8A7B1;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+/* DESCRIPCIÓN */
+
+#productos > p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    color: #B98E98;
+    margin-bottom: 40px;
+}
+
+/* NOMBRES DE LOS PRODUCTOS */
+
+.producto-card h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: #B98E98;
+    margin-top: 18px;
+}
+
+/* PRECIOS */
+
+.producto-card p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #D8A7B1;
+    margin: 10px 0;
+}
+
+/* DETALLES */
+
+.producto-card small {
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: #A98D91;
+}
+
+
+/* =====================================
+   5. CUADRÍCULA DE PRODUCTOS
+===================================== */
+
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.producto-card {
+    width: 100%;
+    min-width: 0;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    padding: 18px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* =====================================
+   6. COLORES DE LA MARCA
+===================================== */
+
+/*
+Rosa principal: #F1C1CC
+Rosa secundario: #D8A7B1
+Beige: #F7F4EF
+Blanco: #FAFAFA
+Dorado: #C9B27C
+*/
+/* TARJETAS DE PRODUCTOS */
+
+.producto-card {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+}
+
+.producto-card img,
+.imagen-pendiente {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.imagen-pendiente {
+    background-color: #F1C1CC;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.producto-card h3 {
+    margin-top: 15px;
+    color: #D8A7B1;
+}
+
+.producto-card p {
+    color: #D8A7B1;
+    font-weight: bold;
+    margin: 10px 0;
+}
+/* BOTÓN DE WHATSAPP */
+
+.boton-whatsapp {
+    display: inline-block;
+    background-color: #D8A7B1;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.boton-whatsapp:hover {
+    background-color: #C58F9C;
+    transform: translateY(-3px);
+}
+/* ALINEAR TARJETAS Y BOTONES */
+
+.producto-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.producto-card .boton-whatsapp {
+    margin-top: auto;
+    align-self: center;
+    margin-bottom: 5px;
+}
+.producto-admin {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.producto-admin {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 16px;
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid #f0d5dc;
+    border-radius: 14px;
+}
+
+.producto-admin img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.producto-admin div {
+    flex: 1;
+    text-align: left;
+}
+
+.producto-admin strong {
+    font-size: 18px;
+}
+
+.producto-admin p {
+    margin: 6px 0;
+}
+
+.producto-admin button {
+    padding: 8px 14px;
+    font-size: 14px;
+    flex-shrink: 0;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.producto-admin .editar,
+.producto-admin .estado {
+    background: #d8a7b1;
+}
+
+.producto-admin .eliminar {
+    background: #c0504d;
+}
+.logo-imagen {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    margin: 0 auto;
+}
