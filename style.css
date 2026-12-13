@@ -299,3 +299,47 @@ Dorado: #C9B27C
 .no-wrap {
     white-space: nowrap;
 }
+/* AJUSTES PARA CELULARES */
+@media (max-width: 600px) {
+
+    .encabezado {
+        padding: 35px 15px;
+    }
+
+    .encabezado img {
+        width: 90%;
+        max-width: 360px;
+        height: auto;
+        display: block;
+        margin: 0 auto 20px;
+    }
+
+    .eslogan {
+        font-size: 17px;
+        line-height: 1.5;
+        margin: 15px auto;
+        max-width: 340px;
+    }
+
+    #productos {
+        padding: 45px 12px;
+    }
+
+    #productos h2 {
+        font-size: 34px;
+    }
+
+    #productos p {
+        font-size: 17px;
+    }
+
+    .productos-grid {
+        grid-template-columns: 1fr;
+        padding: 0 10px;
+        gap: 20px;
+    }
+
+    .producto-card {
+        width: 100%;
+    }
+}
