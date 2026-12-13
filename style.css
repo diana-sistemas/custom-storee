@@ -343,3 +343,7 @@ Dorado: #C9B27C
         width: 100%;
     }
 }
+.producto-card small {
+    display: block;
+    margin-bottom: 16px;
+}
