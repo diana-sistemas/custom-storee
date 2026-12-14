@@ -25,13 +25,14 @@
     catalogo.innerHTML = "<p>Cargando productos...</p>";
 
     const CATEGORIAS = [
-        "Aros",
-        "Llaveros",
-        "Strap para celulares",
-        "Toploaders",
-        "Vasos de vidrio",
-        "Ropa"
-    ];
+    "Aros",
+    "Llaveros",
+    "Strap para celulares",
+    "Toploaders",
+    "Vasos de vidrio",
+    "Ropa",
+    "Extras"
+];
 
 
     // 3. CONSULTAR PRODUCTOS

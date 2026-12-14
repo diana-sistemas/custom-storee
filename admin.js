@@ -165,6 +165,7 @@ async function guardarProducto() {
     const precioTexto = document.getElementById("precio").value;
     const archivo = document.getElementById("imagen").files[0];
 const categoria = document.getElementById("categoria").value;
+
     if (!nombre || !archivo) {
         mensajeAdmin.textContent = "Ingresá un nombre y seleccioná una fotografía.";
         return;
