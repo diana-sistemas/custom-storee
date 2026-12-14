@@ -136,6 +136,8 @@ body {
 .producto-card {
     width: 100%;
     min-width: 0;
+    max-width: 340px;
+    margin: 0 auto;
     background-color: #FFFFFF;
     border-radius: 15px;
     padding: 18px;
@@ -346,4 +348,37 @@ Dorado: #C9B27C
 .producto-card small {
     display: block;
     margin-bottom: 16px;
+}
+#categoria {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #e8c9d3;
+    border-radius: 12px;
+    font-size: 16px;
+    background: #fff;
+}
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 0 auto 30px;
+}
+
+.filtros button {
+    padding: 8px 18px;
+    border: 1px solid #e8c9d3;
+    border-radius: 999px;
+    background: #fff;
+    color: #c98a9a;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.filtros button.activo {
+    background: #d8a7b1;
+    border-color: #d8a7b1;
+    color: #fff;
 }

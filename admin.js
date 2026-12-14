@@ -164,7 +164,7 @@ async function guardarProducto() {
     const descripcion = document.getElementById("descripcion").value;
     const precioTexto = document.getElementById("precio").value;
     const archivo = document.getElementById("imagen").files[0];
-
+const categoria = document.getElementById("categoria").value;
     if (!nombre || !archivo) {
         mensajeAdmin.textContent = "Ingresá un nombre y seleccioná una fotografía.";
         return;
@@ -199,6 +199,7 @@ async function guardarProducto() {
             descripcion,
             precio,
             imagen_url: ruta,
+            categoria: categoria || null,
             activo: true
         });
 
@@ -214,7 +215,7 @@ async function guardarProducto() {
     document.getElementById("descripcion").value = "";
     document.getElementById("precio").value = "";
     document.getElementById("imagen").value = "";
-
+document.getElementById("categoria").value = "";
     cargarProductos();
 
 }
